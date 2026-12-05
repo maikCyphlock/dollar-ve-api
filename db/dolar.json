@@ -3,35 +3,35 @@
     {
       "bank": "BBVA Provincial",
       "urlname": "bbva_provincial",
-      "buying": 932.7333,
-      "selling": 958.7462
+      "buying": 935.6122,
+      "selling": 1094.4833
     },
     {
-      "bank": "Banco Venezolano de Crédito",
-      "urlname": "banco_venezolano_de_crédito",
-      "buying": 948.738,
-      "selling": 992.7279
+      "bank": "N58 Banco Digital",
+      "urlname": "n58_banco_digital",
+      "buying": 935.2118,
+      "selling": 935.352
     },
     {
       "bank": "Banesco",
       "urlname": "banesco",
-      "buying": 969.3481,
-      "selling": 976.3437
+      "buying": 1052.3778,
+      "selling": 1042.2529
     },
     {
-      "bank": "Banco Nacional de Crédito BNC",
-      "urlname": "banco_nacional_de_crédito_bnc",
-      "buying": 947.364,
-      "selling": 1033.5842
+      "bank": "Banco de Venezuela",
+      "urlname": "banco_de_venezuela",
+      "buying": 934.3218,
+      "selling": 936.42
     },
     {
       "bank": "BCV",
-      "selling": 935.4819,
-      "buying": 935.4819,
+      "selling": 936.3518,
+      "buying": 936.3518,
       "urlname": "bcv"
     }
   ],
-  "date": "2026-12-04T12:57:36.865Z",
+  "date": "2026-12-05T06:00:55.526Z",
   "source": "bcv.org.ve",
   "logo_img": "https://www.bcv.org.ve/sites/default/files/bcv5_0.ico"
 }
