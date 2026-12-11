@@ -1,37 +1,37 @@
 {
   "exchange_rate": [
     {
-      "bank": "N58 Banco Digital",
-      "urlname": "n58_banco_digital",
-      "buying": 950.5851,
-      "selling": 950.7277
+      "bank": "Banco Mercantil",
+      "urlname": "banco_mercantil",
+      "buying": 978.4532,
+      "selling": 976.1545
     },
     {
       "bank": "Banesco",
       "urlname": "banesco",
-      "buying": 1077.5458,
-      "selling": 1094.8716
+      "buying": 1029.6357,
+      "selling": 1062.3444
     },
     {
-      "bank": "Banco Mercantil",
-      "urlname": "banco_mercantil",
-      "buying": 966.1702,
-      "selling": 988.4531
+      "bank": "Banco Venezolano de Crédito",
+      "urlname": "banco_venezolano_de_crédito",
+      "buying": 945.1787,
+      "selling": 978.3118
     },
     {
-      "bank": "BBVA Provincial",
-      "urlname": "bbva_provincial",
-      "buying": 937.4066,
-      "selling": 937.9245
+      "bank": "Banco Nacional de Crédito BNC",
+      "urlname": "banco_nacional_de_crédito_bnc",
+      "buying": 985.4294,
+      "selling": 1023.5362
     },
     {
       "bank": "BCV",
-      "selling": 938.4037,
-      "buying": 938.4037,
+      "selling": 939.3233,
+      "buying": 939.3233,
       "urlname": "bcv"
     }
   ],
-  "date": "2026-12-10T12:59:43.272Z",
+  "date": "2026-12-11T13:42:06.497Z",
   "source": "bcv.org.ve",
   "logo_img": "https://www.bcv.org.ve/sites/default/files/bcv5_0.ico"
 }
