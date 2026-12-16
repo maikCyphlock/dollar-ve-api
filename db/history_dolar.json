@@ -37905,6 +37905,43 @@
       "date": "2026-12-15T18:20:07.344Z",
       "source": "bcv.org.ve",
       "logo_img": "https://www.bcv.org.ve/sites/default/files/bcv5_0.ico"
+    },
+    {
+      "exchange_rate": [
+        {
+          "bank": "Banesco",
+          "urlname": "banesco",
+          "buying": 1075.471,
+          "selling": 962.4404
+        },
+        {
+          "bank": "Banco Mercantil",
+          "urlname": "banco_mercantil",
+          "buying": 966.9295,
+          "selling": 951.2095
+        },
+        {
+          "bank": "BanCaribe",
+          "urlname": "bancaribe",
+          "buying": 1057.0594,
+          "selling": 1066.7209
+        },
+        {
+          "bank": "Banco Exterior",
+          "urlname": "banco_exterior",
+          "buying": 994.1525,
+          "selling": 1058.6536
+        },
+        {
+          "bank": "BCV",
+          "selling": 939.7554,
+          "buying": 939.7554,
+          "urlname": "bcv"
+        }
+      ],
+      "date": "2026-12-16T10:59:36.357Z",
+      "source": "bcv.org.ve",
+      "logo_img": "https://www.bcv.org.ve/sites/default/files/bcv5_0.ico"
     }
   ]
 }
