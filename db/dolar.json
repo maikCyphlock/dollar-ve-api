@@ -1,37 +1,37 @@
 {
   "exchange_rate": [
     {
+      "bank": "Banesco",
+      "urlname": "banesco",
+      "buying": 1006.4314,
+      "selling": 1056.4834
+    },
+    {
       "bank": "Banco Mercantil",
       "urlname": "banco_mercantil",
-      "buying": 940.3429,
-      "selling": 941.1204
+      "buying": 965.2094,
+      "selling": 941.9875
     },
     {
       "bank": "BBVA Provincial",
       "urlname": "bbva_provincial",
-      "buying": 952.7915,
-      "selling": 984.7563
+      "buying": 960.9638,
+      "selling": 985.8562
     },
     {
-      "bank": "Banco Exterior",
-      "urlname": "banco_exterior",
-      "buying": 1012.107,
-      "selling": 1055.6727
-    },
-    {
-      "bank": "Banco Venezolano de Crédito",
-      "urlname": "banco_venezolano_de_crédito",
-      "buying": 947.6675,
-      "selling": 970.7275
+      "bank": "Banco Nacional de Crédito BNC",
+      "urlname": "banco_nacional_de_crédito_bnc",
+      "buying": 959.0126,
+      "selling": 1006.3797
     },
     {
       "bank": "BCV",
-      "selling": 940.7704,
-      "buying": 940.7704,
+      "selling": 947.4028,
+      "buying": 947.4028,
       "urlname": "bcv"
     }
   ],
-  "date": "2026-12-18T03:56:51.031Z",
+  "date": "2026-12-19T03:52:48.997Z",
   "source": "bcv.org.ve",
   "logo_img": "https://www.bcv.org.ve/sites/default/files/bcv5_0.ico"
 }
