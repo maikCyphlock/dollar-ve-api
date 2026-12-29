@@ -38386,6 +38386,43 @@
       "date": "2026-12-28T04:49:03.437Z",
       "source": "bcv.org.ve",
       "logo_img": "https://www.bcv.org.ve/sites/default/files/bcv5_0.ico"
+    },
+    {
+      "exchange_rate": [
+        {
+          "bank": "Banco Nacional de Crédito BNC",
+          "urlname": "banco_nacional_de_crédito_bnc",
+          "buying": 949.3839,
+          "selling": 950.5566
+        },
+        {
+          "bank": "Banco Venezolano de Crédito",
+          "urlname": "banco_venezolano_de_crédito",
+          "buying": 949.3149,
+          "selling": 954.0255
+        },
+        {
+          "bank": "100% Banco",
+          "urlname": "100%_banco",
+          "buying": 1058.8291,
+          "selling": 1037.0909
+        },
+        {
+          "bank": "Banesco",
+          "urlname": "banesco",
+          "buying": 1059.2537,
+          "selling": 1068.3788
+        },
+        {
+          "bank": "BCV",
+          "selling": 950.0484,
+          "buying": 950.0484,
+          "urlname": "bcv"
+        }
+      ],
+      "date": "2026-12-29T05:55:59.100Z",
+      "source": "bcv.org.ve",
+      "logo_img": "https://www.bcv.org.ve/sites/default/files/bcv5_0.ico"
     }
   ]
 }
